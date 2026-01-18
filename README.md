@@ -1,6 +1,6 @@
  <picture>
-   <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/cilium/hubble@master/Documentation/images/hubble_logo.png" width="350" alt="Hubble Logo">
-   <img src="https://cdn.jsdelivr.net/gh/cilium/hubble@master/Documentation/images/hubble_logo-dark.png" width="350" alt="Hubble Logo">
+   <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/cilium/hubble@main/Documentation/images/hubble_logo.png" width="350" alt="Hubble Logo">
+   <img src="https://cdn.jsdelivr.net/gh/cilium/hubble@main/Documentation/images/hubble_logo-dark.png" width="350" alt="Hubble Logo">
 </picture>
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
@@ -67,19 +67,12 @@ powers.
 
 ## Releases
 
-Since the release of v0.8, the Hubble CLI is backward compatible with all
-supported Cilium releases. For this reason, only the latest Hubble CLI version
-is maintained.
+The Hubble CLI is backward compatible with all supported Cilium releases. For
+this reason, only the latest Hubble CLI version is maintained.
 
 | Version                                              | Release Date         | Maintained | Supported Cilium Version | Artifacts                                                               |
 |------------------------------------------------------|----------------------|------------|--------------------------|-------------------------------------------------------------------------|
-| [v0.11](https://github.com/cilium/hubble/tree/v0.11) | 2023-06-07 (v0.11.6) | Yes        | Cilium 1.13 and older    | [GitHub Release](https://github.com/cilium/hubble/releases/tag/v0.11.6) |
-| [v0.10](https://github.com/cilium/hubble/tree/v0.10) | 2022-06-22 (v0.10.0) | No         | Cilium 1.12 and older    | [GitHub Release](https://github.com/cilium/hubble/releases/tag/v0.10.0) |
-| [v0.9](https://github.com/cilium/hubble/tree/v0.9)   | 2021-11-30 (v0.9.0)  | No         | Cilium 1.11 and older    | [GitHub Release](https://github.com/cilium/hubble/releases/tag/v0.9.0)  |
-| [v0.8](https://github.com/cilium/hubble/tree/v0.8)   | 2021-09-10 (v0.8.2)  | No         | Cilium 1.10 and older    | [GitHub Release](https://github.com/cilium/hubble/releases/tag/v0.8.2)  |
-| [v0.7](https://github.com/cilium/hubble/tree/v0.7)   | 2020-10-22 (v0.7.1)  | No         | Cilium 1.9 and older     | [GitHub Release](https://github.com/cilium/hubble/releases/tag/v0.7.1)  |
-| [v0.6](https://github.com/cilium/hubble/tree/v0.6)   | 2020-05-29 (v0.6.1)  | No         | Cilium 1.8               | [GitHub Release](https://github.com/cilium/hubble/releases/tag/v0.6.1)  |
-| [v0.5](https://github.com/cilium/hubble/tree/v0.5)   | 2020-07-28 (v0.5.2)  | No         | Cilium 1.7               | [GitHub Release](https://github.com/cilium/hubble/releases/tag/v0.5.2)  |
+| [v1.18](https://github.com/cilium/hubble/tree/main)  | 2025-10-24 (v1.18.3) | Yes        | Cilium 1.18 and older    | [GitHub Release](https://github.com/cilium/hubble/releases/tag/v1.18.3) |
 
 ## Component Stability
 
@@ -160,7 +153,7 @@ connections, DNS queries, HTTP requests, Kafka communication, and much more.
 
 Identifying pods which have received DNS response indicating failure:
 
-    hubble observe --since=1m -t l7 -j \
+    hubble observe --since=1m -t l7 -o json \
        | jq 'select(.l7.dns.rcode==3) | .destination.namespace + "/" + .destination.pod_name' \
        | sort | uniq -c | sort -r
       42 "starwars/jar-jar-binks-6f5847c97c-qmggv"
@@ -278,7 +271,7 @@ flag. For example:
 
 # Community
 
-Join the [Cilium Slack #hubble channel](https://cilium.herokuapp.com/) to chat
+Join the [Cilium Slack #hubble channel](https://slack.cilium.io) to chat
 with Cilium Hubble developers and other Cilium / Hubble users. This is a good
 place to learn about Hubble and Cilium, ask questions, and share your
 experiences.

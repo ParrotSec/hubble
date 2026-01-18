@@ -5,6 +5,534 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v1.18.5] - 2026-01-05
+[v1.18.5]: https://github.com/cilium/cilium/compare/v1.18.3...v1.18.5
+
+Summary of Changes
+------------------
+
+**Misc Changes:**
+* chore(deps): update actions/checkout action to v6.0.1 (cilium/hubble#1738, @renovate[bot])
+* chore(deps): update actions/setup-go action to v6.1.0 (cilium/hubble#1734, @renovate[bot])
+* chore(deps): update all github action dependencies (patch) (cilium/hubble#1740, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.18.3 (cilium/hubble#1726, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.19.1 (cilium/hubble#1730, @renovate[bot])
+* chore(deps): update dependency kubernetes-sigs/kind to v0.31.0 (cilium/hubble#1742, @renovate[bot])
+* chore(deps): update golang to v1.25.4 (patch) (cilium/hubble#1729, @renovate[bot])
+* chore(deps): update golang to v1.25.5 (patch) (cilium/hubble#1739, @renovate[bot])
+* chore(deps): update helm/kind-action action to v1.13.0 (cilium/hubble#1728, @renovate[bot])
+* chore(deps): update library/golang:1.25.5-alpine docker digest to ac09a5f (cilium/hubble#1741, @renovate[bot])
+
+## [v1.18.3] - 2025-10-24
+[v1.18.3]: https://github.com/cilium/cilium/compare/v1.18.0...v1.18.3
+
+**Misc Changes:**
+* chore(deps): update actions/setup-go action to v6 (cilium/hubble#1716, @renovate[bot])
+* chore(deps): update all github action dependencies (patch) (cilium/hubble#1708, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.18.2 (cilium/hubble#1718, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.19.0 (cilium/hubble#1719, @renovate[bot])
+* chore(deps): update dependency kubernetes-sigs/kind to v0.30.0 (cilium/hubble#1715, @renovate[bot])
+* chore(deps): update golang to v1.25.3 (patch) (cilium/hubble#1720, @renovate[bot])
+* chore(deps): update module github.com/go-viper/mapstructure/v2 to v2.4.0 [security] (cilium/hubble#1717, @renovate[bot])
+* Update stable release to 1.18.0 (cilium/hubble#1705, @glibsm)
+
+
+## [v1.18.0] - 2025-08-11
+[v1.18.0]: https://github.com/cilium/cilium/compare/v1.17.5...v1.18.0
+
+**Minor Changes:**
+* hubble-cli: new `--print-policy-names` option to show the names of (C)CNPs that allowed or denied traffic (cilium/cilium#39453, @antonipp)
+* hubble: send server version using metadata in gRPC responses (cilium/cilium#38668, @devodev)
+* loader: attach datapath to IPIP tunnel devices (cilium/cilium#37346, @gyutaeb)
+
+**Bugfixes:**
+* hubble: escape terminal special characters from observe output (cilium/cilium#37401, @devodev)
+
+**Misc Changes:**
+* chore(deps): update dependency helm/helm to v3.18.4 (cilium/hubble#1695, @renovate[bot])
+* chore(deps): update golang to v1.24.5 (patch) (cilium/hubble#1696, @renovate[bot])
+* chore(deps): update library/golang:1.24.5-alpine docker digest to daae04e (cilium/hubble#1698, @renovate[bot])
+
+## [v1.17.5] - 2025-06-23
+[v1.17.3]: https://github.com/cilium/cilium/compare/v1.17.3...v1.17.5
+
+**Misc Changes:**
+* chore(deps): update actions/setup-go action to v5.5.0 (cilium/hubble#1680, @renovate[bot])
+* chore(deps): update all github action dependencies (minor) (cilium/hubble#1683, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.17.4 (cilium/hubble#1682, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.18.3 (cilium/hubble#1689, @renovate[bot])
+* chore(deps): update dependency kubernetes-sigs/kind to v0.29.0 (cilium/hubble#1684, @renovate[bot])
+* chore(deps): update library/golang docker tag to v1.24.4 (cilium/hubble#1687, @renovate[bot])
+* chore(deps): update library/golang:1.24.3-alpine docker digest to b4f875e (cilium/hubble#1685, @renovate[bot])
+* Update CONTRIBUTING.md (cilium/hubble#1681, @xmulligan)
+* Update stable release to 1.17.3 (cilium/hubble#1677, @chancez)
+
+## [v1.17.3] - 2025-04-30
+[v1.17.3]: https://github.com/cilium/cilium/compare/v1.17.2...v1.17.3
+
+**Misc Changes:**
+* chore(deps): update all github action dependencies (patch) (cilium/hubble#1672, @renovate[bot])
+* chore(deps): update library/golang docker tag to v1.23.8 (cilium/hubble#1671, @renovate[bot])
+* chore(deps): update module golang.org/x/net to v0.38.0 [security] (cilium/hubble#1673, @renovate[bot])
+* Update stable to 1.17.2 (cilium/hubble#1670, @chancez)
+
+## [v1.17.2] - 2025-04-01
+[v1.17.2]: https://github.com/cilium/cilium/compare/v1.17.1...v1.17.2
+
+**Bugfixes:**
+* hubble: escape terminal special characters from observe output (Backport PR cilium/cilium#37648, Upstream PR cilium/cilium#37401, @devodev)
+
+**Misc Changes:**
+* chore(deps): update actions/setup-go action to v5.4.0 (cilium/hubble#1667, @renovate[bot])
+* chore(deps): update all github action dependencies (patch) (cilium/hubble#1666, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.17.1 (cilium/hubble#1661, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.17.1 (cilium/hubble#1659, @renovate[bot])
+* chore(deps): update dependency kubernetes-sigs/kind to v0.27.0 (cilium/hubble#1660, @renovate[bot])
+* chore(deps): update library/golang docker tag to v1.23.7 (cilium/hubble#1664, @renovate[bot])
+* chore(deps): update module golang.org/x/net to v0.36.0 [security] (cilium/hubble#1665, @renovate[bot])
+* update stable release to 1.17.1 (cilium/hubble#1658, @rolinh)
+
+## [v1.17.1] - 2025-02-12
+[v1.17.1]: https://github.com/cilium/cilium/compare/v1.17.0...v1.17.1
+
+**Minor Changes:**
+* update Go to v1.23.6 and fix Renovate handling of Go (cilium/hubble#1650, @rolinh)
+
+**Misc Changes:**
+* migrate Renovate config (cilium/hubble#1652, @rolinh)
+* migrate Renovate config take #2 (cilium/hubble#1654, @rolinh)
+* Update stable release to 1.17.0 (cilium/hubble#1649, @rolinh)
+
+## [v1.17.0] - 2025-02-07
+[v1.17.0]: https://github.com/cilium/cilium/compare/v1.16.6...v1.17.0
+
+**Minor Changes:**
+* Add support for automatic port-forwarding in Hubble CLI Replace kubectl-based port-forwarding with native implementation in Cilium CLI (cilium/cilium#35483, @devodev)
+* hubble: from and to cluster filters (cilium/cilium#33325, @kaworu)
+* hubble: Stop building 32-bit binaries (cilium/cilium#35974, @michi-covalent)
+
+**Bugfixes:**
+* hubble: add printer for lost events (cilium/cilium#35208, @aanm)
+* hubble: consistently use v as prefix for the Hubble version (cilium/cilium#35891, @rolinh)
+
+**CI Changes:**
+* Add Hubble CLI integration tests and skip running e2e/conformance on Hubble CLI only changes (cilium/cilium#33850, @chancez)
+
+**Misc Changes:**
+* .github: add cache to cilium-cli and hubble-cli build workflows (cilium/cilium#34847, @aanm)
+* hubble: Add 'release' Make target (cilium/cilium#35561, @michi-covalent)
+* hubble: Combine hubble and hubble-bin make targets (cilium/cilium#35256, @michi-covalent)
+* hubble: remove outdated //go:build go1.18 tag (cilium/cilium#35174, @tklauser)
+* hubble: Use hubble-bin target to generate release binaries (cilium/cilium#35127, @michi-covalent)
+* make: add hubble cli to kind-image-fast-agent (cilium/cilium#35344, @kaworu)
+* Refactor Hubble as a cell (cilium/cilium#35206, @kaworu)
+* Remove deprecated call to DialContext in Hubble (cilium/cilium#34241, @davchos)
+* Use Go standard library slices package more extensively (cilium/cilium#34796, @tklauser)
+* chore(deps): update actions/setup-go action to v5.3.0 (cilium/hubble#1645, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.16.6 (cilium/hubble#1644, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.17.0 (cilium/hubble#1646, @renovate[bot])
+* Update stable release to 1.16.6 (cilium/hubble#1643, @chancez)
+
+## [v1.16.6] - 2025-01-22
+[v1.16.6]: https://github.com/cilium/cilium/compare/v1.16.5...v1.16.6
+
+**Misc Changes:**
+* chore(deps): update all github action dependencies (minor) (cilium/hubble#1638, @renovate[bot])
+* chore(deps): update all github action dependencies (patch) (cilium/hubble#1637, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.17.0 (cilium/hubble#1641, @renovate[bot])
+* chore(deps): update helm/kind-action action to v1.12.0 (cilium/hubble#1639, @renovate[bot])
+* chore(deps): update module golang.org/x/net to v0.33.0 [security] (cilium/hubble#1636, @renovate[bot])
+* Update readme/stable.txt to v1.16.5 (cilium/hubble#1635, @chancez)
+
+## [v1.16.5] - 2024-12-18
+[v1.16.5]: https://github.com/cilium/cilium/compare/v1.16.4...v1.16.5
+
+**CI Changes:**
+* Remove Dockerfile (cilium/hubble#1631, @michi-covalent)
+
+**Misc Changes:**
+* chore(deps): update actions/setup-go action to v5.2.0 (cilium/hubble#1633, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.16.4 (cilium/hubble#1624, @renovate[bot])
+* chore(deps): update docker.io/library/alpine docker tag to v3.21.0 (cilium/hubble#1627, @renovate[bot])
+* chore(deps): update docker.io/library/alpine:3.21.0 docker digest to 21dc606 (cilium/hubble#1628, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v6.10.0 (cilium/hubble#1625, @renovate[bot])
+* chore(deps): update golang to v1.23.4 (patch) (cilium/hubble#1626, @renovate[bot])
+* release: Remove the step to post a Slack message (cilium/hubble#1622, @michi-covalent)
+* Update stable release to 1.16.4 (cilium/hubble#1623, @michi-covalent)
+
+## [v1.16.4] - 2024-11-20
+[v1.16.4]: https://github.com/cilium/cilium/compare/v1.16.3...v1.16.4
+
+**Misc Changes:**
+* hubble: Add 'release' Make target (Backport PR cilium/cilium#35781, Upstream PR cilium/cilium#35561, @michi-covalent)
+* chore(deps): update dependency helm/helm to v3.16.3 (cilium/hubble#1619, @renovate[bot])
+* chore(deps): update dependency kubernetes-sigs/kind to v0.25.0 (cilium/hubble#1616, @renovate[bot])
+* chore(deps): update docker.io/library/alpine:3.20.3 docker digest to 1e42bbe (cilium/hubble#1617, @renovate[bot])
+* chore(deps): update golang (cilium/hubble#1618, @renovate[bot])
+* chore(deps): update golang to v1.23.3 (patch) (cilium/hubble#1614, @renovate[bot])
+* Update stable release to 1.16.3 (cilium/hubble#1611, @michi-covalent)
+
+## [v1.16.3] - 2024-10-25
+[v1.16.3]: https://github.com/cilium/cilium/compare/v1.16.2...v1.16.3
+
+**Bugfixes:**
+* hubble: add printer for lost events (Backport PR cilium/cilium#35274, Upstream PR cilium/cilium#35208, @aanm)
+
+**Minor Changes:**
+* .github: add cache to cilium-cli and hubble-cli build workflows (Backport PR cilium/cilium#35157, Upstream PR cilium/cilium#34847, @aanm)
+* Makefile cleanups / improvements (cilium/hubble#1600, @michi-covalent)
+
+**Misc Changes:**
+* chore(deps): update actions/checkout action to v4.2.2 (cilium/hubble#1604, @renovate[bot])
+* chore(deps): update actions/setup-go action to v5.1.0 (cilium/hubble#1605, @renovate[bot])
+* chore(deps): update all github action dependencies (patch) (cilium/hubble#1602, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.16.3 (cilium/hubble#1603, @renovate[bot])
+* Update stable release to 1.16.2 (cilium/hubble#1599, @michi-covalent)
+* Update the release issue template (cilium/hubble#1597, @michi-covalent)
+
+## [v1.16.2] - 2024-10-03
+[v1.16.2]: https://github.com/cilium/cilium/compare/v1.16.1...v1.16.2
+
+**Misc Changes:**
+* chore(deps): update actions/checkout action to v4.2.0 (cilium/hubble#1590, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.16.2 (cilium/hubble#1589, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.16.1 (cilium/hubble#1588, @renovate[bot])
+* chore(deps): update dependency ubuntu to v24 (cilium/hubble#1591, @renovate[bot])
+* chore(deps): update docker.io/library/alpine docker tag to v3.20.3 (cilium/hubble#1587, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v6.8.0 (cilium/hubble#1592, @renovate[bot])
+* chore(deps): update golang (cilium/hubble#1586, @renovate[bot])
+* chore(deps): update golang to v1.23.2 (patch) (cilium/hubble#1593, @renovate[bot])
+* Update stable release to 1.16.1 (cilium/hubble#1585, @glibsm)
+
+## [v1.16.1] - 2024-09-11
+[v1.16.1]: https://github.com/cilium/cilium/compare/v1.16.0...v1.16.1
+
+**Misc Changes:**
+* chore(deps): update actions/upload-artifact action to v4.4.0 (cilium/hubble#1582, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v6.6.1 (cilium/hubble#1576, @renovate[bot])
+* chore(deps): update docker/setup-buildx-action action to v3.6.1 (cilium/hubble#1571, @renovate[bot])
+* chore(deps): update golang to v1.23.1 (patch) (cilium/hubble#1583, @renovate[bot])
+
+## [v1.16.0] - 2024-06-24
+[v1.16.0]: https://github.com/cilium/cilium/compare/5aec7f58af0e57f93d5fa65f6e84a5e45609aac0...v1.16.0
+
+**Major Changes:**
+* Move cilium/hubble code to cilium/cilium repo (cilium/cilium#31893, @michi-covalent)
+
+**Minor Changes:**
+* hubble: node labels (cilium/cilium#32851, @kaworu)
+* hubble: support drop\_reason\_desc in flow filter (cilium/cilium#32135, @chaunceyjiang)
+
+**Misc Changes:**
+* Add auto labeler for hubble-cli (cilium/cilium#32343, @aanm)
+* hive: Rebase on cilium/hive (cilium/cilium#32020, @bimmlerd)
+* hubble: Support --cel-expression filter in hubble observe (cilium/cilium#32147, @chancez)
+
+## [v0.13.6] - 2024-06-18
+[v0.13.6]: https://github.com/cilium/hubble/compare/v0.13.5...v0.13.6
+
+**Minor Changes:**
+* [v0.13] Bump golang to v1.21.11 (cilium/hubble#1517, @chancez)
+
+**Misc Changes:**
+* chore(deps): update all github action dependencies (v0.13) (minor) (cilium/hubble#1498, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (cilium/hubble#1497, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (cilium/hubble#1503, @renovate[bot])
+* chore(deps): update docker/login-action action to v3.2.0 (v0.13) (cilium/hubble#1507, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3.25.7 (v0.13) (cilium/hubble#1509, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3.25.8 (v0.13) (cilium/hubble#1516, @renovate[bot])
+* chore(deps): update golang stable (v0.13) (cilium/hubble#1496, @renovate[bot])
+* Prepare for v0.13.5 development (cilium/hubble#1492, @gandro)
+
+## [v0.13.5] - 2024-06-05
+[v0.13.5]: https://github.com/cilium/hubble/compare/v0.13.4...v0.13.5
+
+**Minor Changes:**
+* [v0.13] Bump golang to v1.21.11 (cilium/hubble#1517, @chancez)
+
+**Misc Changes:**
+* chore(deps): update all github action dependencies (v0.13) (minor) (cilium/hubble#1498, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (cilium/hubble#1497, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (cilium/hubble#1503, @renovate[bot])
+* chore(deps): update docker/login-action action to v3.2.0 (v0.13) (cilium/hubble#1507, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3.25.7 (v0.13) (cilium/hubble#1509, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3.25.8 (v0.13) (cilium/hubble#1516, @renovate[bot])
+* chore(deps): update golang stable (v0.13) (cilium/hubble#1496, @renovate[bot])
+* Prepare for v0.13.5 development (cilium/hubble#1492, @gandro)
+
+## [v0.13.4] - 2024-05-13
+[v0.13.4]: https://github.com/cilium/hubble/compare/v0.13.3...v0.13.4
+
+**Misc Changes:**
+* [v0.13] Bump Golang to v1.21.10 (#1491, @gandro)
+* chore(deps): update actions/setup-go action to v5.0.1 (v0.13) (#1474, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (#1461, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (#1469, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (#1486, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3.25.1 (v0.13) (#1462, @renovate[bot])
+* chore(deps): update golangci/golangci-lint-action action to v5 (v0.13) (#1471, @renovate[bot])
+* chore(deps): update golangci/golangci-lint-action action to v5.1.0 (v0.13) (#1475, @renovate[bot])
+* chore(deps): update golangci/golangci-lint-action action to v5.3.0 (v0.13) (#1487, @renovate[bot])
+* chore(deps): update golangci/golangci-lint-action action to v6 (v0.13) (#1488, @renovate[bot])
+* chore(deps): update helm/kind-action action to v1.10.0 (v0.13) (#1470, @renovate[bot])
+* Prepare for v0.13.4 and fix years in CHANGELOG (#1458, @glrf)
+* vendor: Bump Cilium to v1.15.4 (#1489, @gandro)
+
+## [v1.16.0-pre.2] - 2024-05-06
+[v1.16.0-pre.2]: https://github.com/cilium/cilium/compare/v1.16.0-pre.1...v1.16.0-pre.2
+
+**Major Changes:**
+* Move cilium/hubble code to cilium/cilium repo (cilium/cilium#31893, @michi-covalent)
+
+**Minor Changes:**
+* hubble: support drop\_reason\_desc in flow filter (cilium/cilium#32135, @chaunceyjiang)
+
+**Misc Changes:**
+* hive: Rebase on cilium/hive (cilium/cilium#32020, @bimmlerd)
+* hubble: Support --cel-expression filter in hubble observe (cilium/cilium#32147, @chancez)
+
+## [v0.13.3] - 2024-04-18
+[v0.13.3]: https://github.com/cilium/hubble/compare/v0.13.2...v0.13.3
+
+**Misc Changes:**
+* chore(deps): update all github action dependencies (v0.13) (minor) (#1422, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (#1421, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.15.3 (v0.13) (#1435, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.14.4 (v0.13) (#1449, @renovate[bot])
+* chore(deps): update docker/setup-buildx-action action to v3.3.0 (v0.13) (#1450, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3.24.10 (v0.13) (#1443, @renovate[bot])
+* chore(deps): update golang stable (v0.13) (#1428, @renovate[bot])
+* Prepare for 0.13.3 (#1414, @chancez)
+* v0.13: vendor: update cilium to v1.15.3 (#1433, @rolinh)
+
+## [v0.13.2] - 2024-03-11
+[v0.13.2]: https://github.com/cilium/hubble/compare/v0.13.1...v0.13.2
+
+**Minor Changes:**
+* Dockerfile: Update to Go 1.21.8 and Alpine 3.19.1 (#1412, @chancez)
+
+**Misc Changes:**
+* Prepare for v0.13.2 (#1408, @chancez)
+
+## [v0.13.1] - 2024-03-08
+[v0.13.1]: https://github.com/cilium/hubble/compare/v0.13.0...v0.13.1
+
+**Misc Changes:**
+* [v0.13] Prepare for v0.13.1 (#1351, @kaworu)
+* chore(deps): update all github action dependencies (v0.13) (minor) (#1364, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (minor) (#1375, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (#1363, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (#1382, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (#1389, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.13) (patch) (#1394, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.15.0 (v0.13) (#1373, @renovate[bot])
+* chore(deps): update dependency kubernetes-sigs/kind to v0.22.0 (v0.13) (#1390, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3.23.2 (v0.13) (#1367, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3.24.5 (v0.13) (#1396, @renovate[bot])
+* chore(deps): update golang stable (v0.13) (#1362, @renovate[bot])
+* chore(deps): update golang stable (v0.13) (#1372, @renovate[bot])
+* chore(deps): update golangci/golangci-lint-action action to v4 (v0.13) (#1384, @renovate[bot])
+
+## [v0.13.0] - 2024-01-15
+[v0.13.0]: https://github.com/cilium/hubble/compare/v0.12.3...v0.13.0
+
+**Minor Changes:**
+* Add --cluster flag for filtering by cluster (#1309, @chancez)
+* Add flags to filter for pods and services in any namespace (#1308, @glrf)
+* Make `--namespace` flag more intuitive and allow both `--namespace` and `--pod` flag (#1279, @glrf)
+* Add http header filter to hubble observe (#1277, @ChrsMark)
+* Add HTTP URL filter (#1236, @glrf)
+* Add request timeout flag for unary RPCs (#1290, @chancez)
+* Display server provided flows rate (#1272, @glrf)
+
+**Bugfixes:**
+* Fix client certificate requests when no client certificate is specified (#1123, @chancez)
+* Fix raw-filter flags by binding flags to viper only if command is run (#1202, @glrf)
+
+**CI Changes:**
+* ci: fix CodeQL workflow for v0.12, update deps in integration tests (#1131, @rolinh)
+* ci: replace deprecated use of set-output (#1124, @rolinh)
+* ci: run slowg analyzer (#1183, @rolinh)
+* Renovate: Attempt to update Makefile golang with other Go deps (#1175, @chancez)
+* renovate: Configure automerge only from trusted packages (#1278, @chancez)
+
+**Misc Changes:**
+* treewide: switch the logger to slog (#1108, @rolinh)
+* build(deps): bump golang.org/x/net from 0.15.0 to 0.17.0 (#1251, @dependabot[bot])
+* Add filter flag documentation and examples to help message (#1203, @glrf)
+* Automerge Renovate minor/patch updates (#1263, @chancez)
+* build: update docker.io/library/golang docker tag to alpine v3.19 (#1342, @kaworu)
+* chore(deps): update actions/checkout action to v3.6.0 (main) (#1194, @renovate[bot])
+* chore(deps): update actions/checkout action to v4 (main) (#1207, @renovate[bot])
+* chore(deps): update actions/download-artifact action to v4.1.0 (main) (#1334, @renovate[bot])
+* chore(deps): update actions/setup-go action to v5 (main) (#1313, @renovate[bot])
+* chore(deps): update actions/upload-artifact action to v3.1.3 (main) (#1204, @renovate[bot])
+* chore(deps): update all github action dependencies (main) (minor) (#1156, @renovate[bot])
+* chore(deps): update all github action dependencies (main) (minor) (#1227, @renovate[bot])
+* chore(deps): update all github action dependencies (main) (patch) (#1155, @renovate[bot])
+* chore(deps): update all github action dependencies (main) (patch) (#1188, @renovate[bot])
+* chore(deps): update all github action dependencies (main) (patch) (#1264, @renovate[bot])
+* chore(deps): update all github action dependencies (main) (patch) (#1292, @renovate[bot])
+* chore(deps): update all github action dependencies (main) (patch) (#1324, @renovate[bot])
+* chore(deps): update all github action dependencies (master) (minor) (#1138, @renovate[bot])
+* chore(deps): update all github action dependencies to v3 (main) (major) (#1219, @renovate[bot])
+* chore(deps): update all github action dependencies to v4 (main) (major) (#1326, @renovate[bot])
+* chore(deps): update dependency cilium/cilium to v1.14.2 (main) (#1224, @renovate[bot])
+* chore(deps): update dependency go to v1.21.3 (main) (#1268, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.12.3 (main) (#1184, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.13.1 (main) (#1255, @renovate[bot])
+* chore(deps): update dependency helm/helm to v3.13.2 (main) (#1286, @renovate[bot])
+* chore(deps): update docker.io/library/alpine docker tag to v3.18.3 (main) (#1179, @renovate[bot])
+* chore(deps): update docker.io/library/alpine docker tag to v3.18.4 (main) (#1231, @renovate[bot])
+* chore(deps): update docker.io/library/alpine docker tag to v3.18.5 (main) (#1303, @renovate[bot])
+* chore(deps): update docker.io/library/alpine docker tag to v3.19.0 (main) (#1318, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v4.2.0 (main) (#1208, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v4.2.1 (main) (#1214, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v5 (main) (#1220, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v5.1.0 (main) (#1297, @renovate[bot])
+* chore(deps): update docker/setup-buildx-action action to v2.10.0 (main) (#1197, @renovate[bot])
+* chore(deps): update docker/setup-buildx-action action to v2.9.1 (master) (#1126, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.20.4 (master) (#1136, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.0 (master) (#1148, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.3 (main) (#1181, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.5 (main) (#1196, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.7 (main) (#1217, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.8 (main) (#1225, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.9 (main) (#1232, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.2 (main) (#1240, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.3 (main) (#1260, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.4 (main) (#1270, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.5 (main) (#1275, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.8 (main) (#1302, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.9 (main) (#1311, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3 (main) (#1327, @renovate[bot])
+* chore(deps): update github/codeql-action action to v3.23.0 (main) (#1341, @renovate[bot])
+* chore(deps): update golang (main) (#1230, @renovate[bot])
+* chore(deps): update golang (main) (#1281, @renovate[bot])
+* chore(deps): update golang (main) (#1305, @renovate[bot])
+* chore(deps): update golang (main) (#1307, @renovate[bot])
+* chore(deps): update golang (main) (#1323, @renovate[bot])
+* chore(deps): update golang (main) (#1333, @renovate[bot])
+* chore(deps): update golang (main) (patch) (#1237, @renovate[bot])
+* chore(deps): update golang to v1.20.6 (master) (patch) (#1127, @renovate[bot])
+* chore(deps): update golang to v1.20.7 (main) (patch) (#1171, @renovate[bot])
+* chore(deps): update golang to v1.21.0 (main) (minor) (#1177, @renovate[bot])
+* chore(deps): update golang to v1.21.1 (main) (patch) (#1205, @renovate[bot])
+* chore(deps): update golang to v1.21.3 (main) (patch) (#1256, @renovate[bot])
+* chore(deps): update golang to v1.21.4 (main) (patch) (#1287, @renovate[bot])
+* chore(deps): update golang to v1.21.5 (main) (patch) (#1310, @renovate[bot])
+* chore(deps): update golang to v1.21.6 (main) (patch) (#1340, @renovate[bot])
+* chore(deps): update golangci/golangci-lint docker tag to v1.54.1 (main) (#1187, @renovate[bot])
+* chore(deps): update golangci/golangci-lint docker tag to v1.54.2 (main) (#1193, @renovate[bot])
+* chore(deps): update golangci/golangci-lint docker tag to v1.55.0 (main) (#1267, @renovate[bot])
+* chore(deps): update golangci/golangci-lint docker tag to v1.55.1 (main) (#1274, @renovate[bot])
+* chore(deps): update golangci/golangci-lint docker tag to v1.55.2 (main) (#1284, @renovate[bot])
+* chore(deps): update golangci/golangci-lint-action action to v3.7.0 (main) (#1189, @renovate[bot])
+* chore(deps): update helm/kind-action action to v1.8.0 (master) (#1129, @renovate[bot])
+* chore(deps): update library/golang docker tag to v1.20.6 (master) (#1128, @renovate[bot])
+* ci: build image for arm64 (#1168, @rolinh)
+* doc and config updates for the v0.12.0 release (#1121, @rolinh)
+* doc: add server flag documentation to watch peers (#1229, @kaworu)
+* doc: update doc readme and remove broken links (#1200, @rolinh)
+* Don't set --last if --input-file is specified (#1153, @michi-covalent)
+* enable new analyzers (protogetter, sloglint and testifylint) (#1295, @rolinh)
+* fix(deps): update all go dependencies main (main) (#1154, @renovate[bot])
+* fix(deps): update all go dependencies main (main) (minor) (#1206, @renovate[bot])
+* fix(deps): update all go dependencies main (main) (minor) (#1288, @renovate[bot])
+* fix(deps): update all go dependencies main (main) (minor) (#1304, @renovate[bot])
+* fix(deps): update all go dependencies main (main) (patch) (#1319, @renovate[bot])
+* fix(deps): update golang.org/x/exp digest to 613f0c0 (master) (#1125, @renovate[bot])
+* fix(deps): update golang.org/x/exp digest to d63ba01 (main) (#1170, @renovate[bot])
+* fix(deps): update golang.org/x/sys digest to 13b15b7 (main) (#1301, @renovate[bot])
+* fix(deps): update module github.com/google/go-cmp to v0.6.0 (main) (#1258, @renovate[bot])
+* fix(deps): update module github.com/spf13/viper to v1.17.0 (main) (#1241, @renovate[bot])
+* fix(deps): update module github.com/spf13/viper to v1.18.0 (main) (#1312, @renovate[bot])
+* fix(deps): update module golang.org/x/sys to v0.11.0 (main) (#1176, @renovate[bot])
+* fix(deps): update module golang.org/x/sys to v0.13.0 (main) (#1238, @renovate[bot])
+* fix(deps): update module golang.org/x/sys to v0.16.0 (main) (#1338, @renovate[bot])
+* fix(deps): update module google.golang.org/grpc to v1.58.2 (main) (#1218, @renovate[bot])
+* fix(deps): update module google.golang.org/grpc to v1.58.3 (main) (#1257, @renovate[bot])
+* fix(deps): update module google.golang.org/grpc to v1.59.0 (main) (#1265, @renovate[bot])
+* fix(deps): update module google.golang.org/grpc to v1.60.0 (main) (#1325, @renovate[bot])
+* fix(deps): update module google.golang.org/protobuf to v1.32.0 (main) (#1336, @renovate[bot])
+* Makefile: Support overriding build options via Makefile.override (#1285, @chancez)
+* Release v0.12.2 follow up (#1254, @rolinh)
+* Release v0.12.3 follow up (#1321, @lambdanis)
+* renovate tweak (#1122, @kaworu)
+* renovate: Add client-go to disabled list (#1167, @sayboras)
+* renovate: Use allowedVersions to limit updates to stable branches (#1244, @chancez)
+* switch the default git branch from master to main (#1147, @kaworu)
+* treewide: use log/slog instead of golang.org/x/exp/slog (#1182, @rolinh)
+* Update README and CHANGELOG to v0.12.1 (#1250, @gandro)
+* vendor: bump Cilium to v1.14.0-rc.0 (#1120, @rolinh)
+* vendor: Fix missing file in vendor (#1269, @chancez)
+* vendor: update golang.org/x/sys to latest unreleased version (#1291, @rolinh)
+
+## [v0.12.3] - 2023-12-08
+[v0.12.3]: https://github.com/cilium/hubble/compare/v0.12.2...v0.12.3
+
+**Misc Changes:**
+
+* chore(deps): update actions/checkout action to v4.1.1 (v0.12) (#1266, @renovate[bot])
+* chore(deps): update actions/setup-go action to v5 (v0.12) (#1316, @renovate[bot])
+* chore(deps): update dependency go to v1.20.11 (v0.12) (#1289, @renovate[bot])
+* chore(deps): update dependency go to v1.20.12 (v0.12) (#1314, @renovate[bot])
+* chore(deps): update docker.io/library/alpine docker tag to v3.18.5 (v0.12) (#1306, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v5.1.0 (v0.12) (#1298, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.2 (v0.12) (#1259, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.3 (v0.12) (#1261, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.4 (v0.12) (#1271, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.5 (v0.12) (#1276, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.8 (v0.12) (#1293, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.9 (v0.12) (#1315, @renovate[bot])
+* chore(deps): update golang stable (v0.12) (#1282, @renovate[bot])
+* deps: Update Go images to v1.20.12 (#1317, @lambdanis)
+
+## [v0.12.2] - 2023-10-12
+[v0.12.2]: https://github.com/cilium/hubble/compare/v0.12.1...v0.12.2
+
+**Misc Changes:**
+
+* vendor: update golang.org/x/net to v0.17.0 [security] (#1252, @rolinh)
+
+## [v0.12.1] - 2023-10-11
+[v0.12.1]: https://github.com/cilium/hubble/compare/v0.12.0...v0.12.1
+
+**Misc Changes:**
+* chore(deps): update actions/checkout action to v3.6.0 (v0.12) (#1195, @renovate[bot])
+* chore(deps): update actions/checkout action to v4 (v0.12) (#1213, @renovate[bot])
+* chore(deps): update actions/checkout action to v4.1.0 (v0.12) (#1228, @renovate[bot])
+* chore(deps): update actions/setup-go action to v4.1.0 (v0.12) (#1180, @renovate[bot])
+* chore(deps): update actions/upload-artifact action to v3.1.3 (v0.12) (#1209, @renovate[bot])
+* chore(deps): update all github action dependencies (v0.12) (patch) (#1143, @renovate[bot])
+* chore(deps): update all github action dependencies to v3 (v0.12) (major) (#1222, @renovate[bot])
+* chore(deps): update docker.io/library/alpine docker tag to v3.18.3 (v0.12) (#1178, @renovate[bot])
+* chore(deps): update docker.io/library/alpine docker tag to v3.18.4 (v0.12) (#1234, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v4.2.1 (v0.12) (#1211, @renovate[bot])
+* chore(deps): update docker/build-push-action action to v5 (v0.12) (#1223, @renovate[bot])
+* chore(deps): update docker/setup-buildx-action action to v2.10.0 (v0.12) (#1199, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.0 (v0.12) (#1149, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.3 (v0.12) (#1166, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.4 (v0.12) (#1190, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.5 (v0.12) (#1198, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.7 (v0.12) (#1221, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.8 (v0.12) (#1226, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.21.9 (v0.12) (#1235, @renovate[bot])
+* chore(deps): update github/codeql-action action to v2.22.1 (v0.12) (#1243, @renovate[bot])
+* chore(deps): update golang stable (v0.12) (#1185, @renovate[bot])
+* chore(deps): update golang stable (v0.12) (#1233, @renovate[bot])
+* chore(deps): update golang stable to v1.20.10 (v0.12) (patch) (#1247, @renovate[bot])
+* chore(deps): update golang stable to v1.20.6 (v0.12) (patch) (#1144, @renovate[bot])
+* chore(deps): update golang stable to v1.20.7 (v0.12) (patch) (#1173, @renovate[bot])
+* chore(deps): update golang stable to v1.20.8 (v0.12) (patch) (#1210, @renovate[bot])
+* chore(deps): update golang to v1.21.1 (v0.12) (minor) (#1212, @renovate[bot])
+* chore(deps): update golangci/golangci-lint-action action to v3.7.0 (v0.12) (#1191, @renovate[bot])
+* chore(deps): update helm/kind-action action to v1.8.0 (v0.12) (#1146, @renovate[bot])
+* chore(deps): update library/golang docker tag to v1.20.6 (v0.12) (#1145, @renovate[bot])
+* Revert "chore(deps): update golang to v1.21.1" (#1245, @chancez)
+* v0.12: ci: build image for arm64 (#1169, @rolinh)
+* v0.12: vendor: update all deps to their latest patch release (#1248, @rolinh)
+
 ## [v0.12.0] - 2023-07-10
 [v0.12.0]: https://github.com/cilium/hubble/compare/v0.11.6...v0.12.0
 
