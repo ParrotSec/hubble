@@ -13,7 +13,7 @@ Comment:
  See each LICENSE files in the projects directories
 
 Files: debian/*
-Copyright: 2023 Sophie Brun <sophie@offensive-security.com>
+Copyright: 2023 Sophie Brun <sophie@kali.org>
 License: Apache-2.0
 Comment: Debian packaging is licensed under the same terms as upstream
 

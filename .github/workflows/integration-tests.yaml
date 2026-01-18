@@ -4,11 +4,11 @@ name: Run integration tests
 on:
   push:
     branches:
-      - master
+      - main
       - v*
   pull_request:
     branches:
-    - master
+    - main
     - v*
 
 concurrency:
@@ -16,24 +16,26 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  HELM_VERSION: v3.10.3
-  KIND_VERSION: v0.17.0
+  # renovate: datasource=github-releases depName=helm/helm
+  HELM_VERSION: v3.19.4
+  # renovate: datasource=github-releases depName=kubernetes-sigs/kind
+  KIND_VERSION: v0.31.0
   KIND_CONFIG: .github/kind-config.yaml
-  CILIUM_VERSION: 1.12.5
+  # renovate: datasource=github-releases depName=cilium/cilium
+  CILIUM_VERSION: v1.18.5
   CILIUM_VALUES: .github/cilium-values.yaml
 
 jobs:
   integration-test:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - name: Checkout the repository
-        uses: actions/checkout@c85c95e3d7251135ab7dc9ce3241c5835cc595a9 # v3.5.3
+        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
       - name: Setup go
-        uses: actions/setup-go@fac708d6674e30b6ba41289acaab6d4b75aa0753 # v4.0.1
+        uses: actions/setup-go@4dc6199c7b1a012772edbd06daecab0f50c9053c # v6.1.0
         with:
-          # renovate: datasource=golang-version depName=go
-          go-version: '1.20.5'
+          go-version-file: 'go.mod'
       - name: Build hubble CLI
         run: make
       - name: Set up Helm
@@ -41,7 +43,7 @@ jobs:
         with:
           version: ${{ env.HELM_VERSION }}
       - name: Create kind cluster
-        uses: helm/kind-action@fa81e57adff234b2908110485695db0f181f3c67 # v1.7.0
+        uses: helm/kind-action@92086f6be054225fa813e0a4b13787fc9088faab # v1.13.0
         with:
           version: ${{ env.KIND_VERSION }}
           config: ${{ env.KIND_CONFIG }}
@@ -57,7 +59,7 @@ jobs:
             --namespace kube-system \
             --version ${{ env.CILIUM_VERSION }} \
             --values ${{ env.CILIUM_VALUES }} \
-            --set kubeProxyReplacement=strict \
+            --set kubeProxyReplacement=true \
             --set k8sServiceHost="${MASTER_IP}" \
             --set k8sServicePort=6443
       - name: Wait for hubble-relay to be running

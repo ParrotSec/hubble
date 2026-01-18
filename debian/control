@@ -10,7 +10,7 @@ Build-Depends: debhelper-compat (= 13),
                golang-any,
                golang-github-fatih-color-dev,
                golang-github-google-go-cmp-dev,
-		       golang-github-sirupsen-logrus-dev,
+	    	   golang-github-sirupsen-logrus-dev,
                golang-github-spf13-cast-dev,
                golang-github-spf13-cobra-dev,
                golang-github-spf13-pflag-dev,
@@ -20,9 +20,8 @@ Build-Depends: debhelper-compat (= 13),
                golang-google-grpc-dev,
                golang-google-protobuf-dev,
                golang-yaml.v2-dev
-Standards-Version: 4.6.2
+Standards-Version: 4.7.2
 Homepage: https://github.com/cilium/hubble
-Rules-Requires-Root: no
 XS-Go-Import-Path: github.com/cilium/hubble
 
 Package: hubble
@@ -30,6 +29,7 @@ Architecture: any
 Depends: ${misc:Depends},
          ${shlibs:Depends}
 Built-Using: ${misc:Built-Using}
+Static-Built-Using: ${misc:Static-Built-Using}
 Description: Network, Service & Security Observability for Kubernetes using eBPF (program)
  Hubble is a fully distributed networking and security observability
  platform for cloud native workloads. It is built on top of Cilium
